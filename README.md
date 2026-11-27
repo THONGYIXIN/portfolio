@@ -1,20 +1,23 @@
-# Thong Yi Xin Portfolio
+# Thong Yi Xin — Portfolio
 
-Responsive portfolio with a warm illustrated project desk, personal photo, project case studies and a playable Neon Clash arena.
+Hi, I’m Yi Xin, a Year 2 Applied AI & Analytics student at Singapore Polytechnic. I enjoy building apps, experimenting with AI and turning ideas into things people can try. I’m exploring internship opportunities in data, AI and software development.
 
-## Files
-- `dist/index.html`: portfolio content
-- `dist/style.css`, `dist/studio.css`, `dist/arena.css`: responsive design and motion
-- `dist/script.js`: project dialogs, filters and motion preference
-- `dist/projects.json`: case studies
-- `dist/`: original project artwork, notebook figures and user-supplied portrait
-- `dist/previews/arena/`: standalone playable Neon Clash preview
-- `dist/Thong_Yi_Xin_Resume.pdf`: corrected resume
+## Featured work
 
-## Arena provenance and scope
-The arena engine, sound module and fighter portraits come from `Neon-Clash-CA2-CLEAN-CODE-BEFORE-SUBMISSION.zip`, the user's final BED CA2 project archive. This preview provides three sample fighter configurations and all four game modes. It adds a standalone selection interface, touch controls, a nonnegative frame delta guard, and lifecycle cleanup. The full Express/Drizzle/libSQL backend is not deployed; accounts, rewards, shop purchases and progression are not persisted here. The case study describes those features from the supplied project source. The earlier Pet Wellness showcase and its unrelated video link have been removed.
+- **Neon Clash (BED CA2):** a browser arena game. Try three sample fighters across four game modes in the playable preview.
+- **WARM / Ibu Nirma:** a cultural learning prototype centred on Bolu Kambu, illustrated cooking materials and storytelling.
+- **Mingle:** a product concept for discovering activities and planning outings with friends.
+- **AI and data projects:** handwritten character recognition, sentiment analysis, a campus equipment assistant, fraud detection with MLflow, and a causal Transformer.
 
-WARM and Mingle use the original project materials. Mingle is a product concept; WARM is a learning prototype. The portrait was supplied by the user and is displayed without image alteration.
+## Explore
 
-## Preview / GitHub Pages
-Serve `dist` over HTTP, e.g. `python -m http.server 8000 --directory dist`. For GitHub Pages publish the contents of `dist` at the branch root. No build step or API credentials are required. Keep the relative asset paths.
+- [Portfolio homepage](index.html)
+- [Play the arena](arena.html)
+- [Resume](Thong_Yi_Xin_Resume.pdf)
+- [LinkedIn](https://www.linkedin.com/in/thongyixin)
+
+## Running locally
+
+This is a static HTML, CSS and JavaScript site. Run `python -m http.server 8000` in the repository and open `http://localhost:8000`. GitHub Pages serves the root of the `main` branch. No build step or API keys are required.
+
+The arena uses the original project’s Canvas engine with a standalone demo interface. Accounts, purchases, rewards and progression are not saved in this preview.
