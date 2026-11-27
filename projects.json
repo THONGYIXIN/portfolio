@@ -1,0 +1,112 @@
+[
+  {
+    "id": "vision",
+    "cat": "AI & data",
+    "title": "Handwritten character recognition",
+    "subtitle": "Computer vision · TensorFlow / Keras",
+    "status": "Implemented coursework",
+    "summary": "A 27-class image classifier for A–Z letters and an unknown class, supported by model comparison and error analysis.",
+    "problem": "Distinguish handwritten characters while identifying which visually similar letters the model confuses.",
+    "work": "Prepared and normalised image data; used stratified train, validation and test splits; compared baseline and improved CNNs with augmentation, batch normalisation and dropout. Selected the improved checkpoint using validation accuracy.",
+    "result": "The recorded improved model achieved 93.48% accuracy on 14,856 test images, compared with 92.48% for the baseline — an increase of 1.00 percentage point.",
+    "learning": "Confusion-matrix analysis revealed difficult letter pairs. Aggregate accuracy is useful, but individual class errors show where a model needs more work.",
+    "image": "cnn-confusion-matrix.png",
+    "caption": "Actual confusion matrix saved in the project notebook."
+  },
+  {
+    "id": "arena",
+    "cat": "Web development",
+    "title": "Neon Clash — Arena Game",
+    "subtitle": "BED CA2 · JavaScript / Canvas / Express / Drizzle / libSQL",
+    "status": "Coursework game · playable arena preview",
+    "summary": "A browser arena game with real-time combat, fighter collections and connected progression systems.",
+    "problem": "Build an interactive game where battles connect meaningfully to fighter upgrades, quests and rewards, with persistent state managed by the backend.",
+    "work": "Developed the Neon Clash coursework project with a Canvas arena, movement, aiming, shooting, abilities and bot opponents. The wider application includes JWT authentication, bcrypt password hashing, a fighter collection, daily quests, reward crates, a shop, leaderboard and community board.",
+    "result": "The final project source contains four modes: Crystal Rush, Solo Survival, Neon Knockout and Vault Raid; 12 seeded fighters; and an 11-table relational schema. The Express backend validates signed battle sessions, calculates rewards and uses transactions for related progression updates. This portfolio runs the arena engine independently with sample configurations.",
+    "learning": "Connecting gameplay to persistent records required clear boundaries between temporary browser state and backend-controlled progression, plus reusable routes, controllers, models and frontend components."
+  },
+  {
+    "id": "assistant",
+    "cat": "AI & data",
+    "title": "Campus equipment assistant",
+    "subtitle": "Generative AI · Python / OpenAI API",
+    "status": "Implemented coursework",
+    "summary": "A campus equipment assistant with structured outputs and an evaluation process that separates valid JSON from correct answers.",
+    "problem": "Answer borrowing, collection and return enquiries while following service rules and identifying genuinely missing information.",
+    "work": "Implemented a four-field JSON contract, validation and error handling. Compared Baseline, V1 and V2 on 12 development cases, then ran repeatability checks and eight final cases using a frozen prompt.",
+    "result": "Each prompt achieved 12/12 valid development outputs and 8/12 correct answers. The selected baseline achieved 8/8 valid final outputs and 4/8 correct answers.",
+    "learning": "Valid output structure does not establish task correctness. The evaluation exposed supplied-date errors, category mistakes and variation across repeated requests."
+  },
+  {
+    "id": "sentiment",
+    "cat": "AI & data",
+    "title": "Pizza review sentiment analysis",
+    "subtitle": "NLP · Python / TensorFlow / Keras",
+    "status": "Implemented coursework",
+    "summary": "Three-class sentiment classification for English and Malay pizza reviews, comparing recurrent model architectures.",
+    "problem": "Turn free-text customer feedback into negative, neutral and positive categories.",
+    "work": "Cleaned reviews, tokenised and padded text, compared SimpleRNN and BiLSTM variants, and tested embedding sizes of 16, 32 and 64. Applied sentence-splitting augmentation only to training data.",
+    "result": "The notebook recorded 94.07% accuracy for the tuned augmented BiLSTM on 118 test reviews, versus 92.37% for SimpleRNN.",
+    "learning": "This is a recorded coursework comparison, not an independent production benchmark: the notebook also used test results to select the final model. A fresh unseen evaluation set would be needed for a less biased estimate."
+  },
+  {
+    "id": "mlops",
+    "cat": "AI & data",
+    "title": "Fraud detection & MLflow",
+    "subtitle": "MLOps · scikit-learn / MLflow / AWS / Docker",
+    "status": "Team coursework",
+    "summary": "Fraud-detection model development and a shared experiment-tracking service for a three-person team.",
+    "problem": "Help teammates compare models consistently and keep experiment information in a shared place.",
+    "work": "My work covered Decision Tree and Random Forest training using shared preprocessing and chronological splits, plus deploying Dockerised MLflow on AWS Elastic Beanstalk.",
+    "result": "Opened the deployed MLflow interface and worked on model comparisons and logging. Proposed RDS MySQL and S3 to replace container-local storage.",
+    "learning": "Deploying the shared service made the storage limitations clear. I proposed RDS MySQL and S3 for persistence; verification of that redesign was still pending in the documented work."
+  },
+  {
+    "id": "warm",
+    "cat": "Product & design",
+    "title": "WARM / Ibu Nirma",
+    "subtitle": "Cultural preservation · Experience design",
+    "status": "Team learning prototype",
+    "summary": "A hands-on way for families to discover Bolu Kambu and the story behind it.",
+    "problem": "Introduce younger generations to a traditional food business while preserving its identity, family story and hands-on knowledge.",
+    "work": "Contributed to the product and service concept and live-demo presentation. The wider concept combined cultural storytelling, family activities and a bilingual website experience.",
+    "result": "Produced learning-kit materials with 16 illustrated ingredient pouches, 10 step cards, ingredient guides, and history and tradition cards. The kit is a paper learning prototype.",
+    "learning": "The design connected discovery, participation and storytelling. Preserving the owner’s values shaped the experience as much as adding digital features."
+  },
+  {
+    "id": "mingle",
+    "cat": "Product & design",
+    "title": "Mingle",
+    "subtitle": "Singapore outings · Product concept",
+    "status": "Product concept",
+    "summary": "A Singapore outing-planning concept for the familiar “so, where are we going?” conversation.",
+    "problem": "Help people move from finding something to do to making a plan with others.",
+    "work": "Worked on the concept and user journey: Discover, Connect, Plan, Go and Share. Explored local activities, community connection and group planning as parts of one experience.",
+    "result": "Mapped a five-stage journey — Discover, Connect, Plan, Go and Share — and developed a concept board with sample screens for activity discovery, friend groups and shared preferences.",
+    "learning": "A useful product needs a clear path from discovery to action, with group coordination considered alongside activity recommendations."
+  },
+  {
+    "id": "transformer",
+    "cat": "AI & data",
+    "title": "Causal Transformer",
+    "subtitle": "Deep learning · Python / PyTorch",
+    "status": "Implemented coursework",
+    "summary": "A causal Transformer exercise focused on tensor shapes, masking and checks that catch subtle implementation errors.",
+    "problem": "Ensure next-character predictions cannot use future input positions and attention stays valid at sequence boundaries.",
+    "work": "Implemented separate Q, K and V projections and repaired a causal mask that produced NaNs. Checked output shapes, attention row sums, future masking and causality, including a sequence length of one.",
+    "result": "Recorded passing attention checks after the mask repair, with normalised row sums and a passing single-token boundary test.",
+    "learning": "Small boundary tests and explicit shape checks can reveal problems that training loss alone may not make obvious."
+  },
+  {
+    "id": "zerowaste",
+    "cat": "Web development",
+    "title": "Zero-waste website",
+    "subtitle": "Frontend · HTML / CSS",
+    "status": "Coursework website",
+    "summary": "A three-page sustainability website combining accessible information with small visual and interactive elements.",
+    "problem": "Make everyday waste reduction ideas easy to explore and relate to.",
+    "work": "Created home, aspirations and about pages with external CSS, a waste comparison chart, a Gardens by the Bay map, tooltips and animation.",
+    "result": "Combined navigation, visual explanation and personal sustainability goals in one frontend project.",
+    "learning": "Page structure, consistent styling and clear information hierarchy help turn a topic into a usable website."
+  }
+]
